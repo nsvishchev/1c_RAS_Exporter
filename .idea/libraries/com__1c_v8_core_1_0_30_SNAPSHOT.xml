@@ -1,0 +1,15 @@
+<component name="libraryTable">
+  <library name="com._1c.v8.core-1.0.30-SNAPSHOT">
+    <CLASSES>
+      <root url="jar://$USER_HOME$/Desktop/com._1c.v8.ibis.admin-1.6.7/lib/com._1c.v8.core-1.0.30-SNAPSHOT.jar!/" />
+      <root url="jar://$USER_HOME$/Desktop/com._1c.v8.ibis.admin-1.6.7/lib/com._1c.v8.ibis.admin-1.6.7.jar!/" />
+      <root url="jar://$USER_HOME$/Desktop/com._1c.v8.ibis.admin-1.6.7/lib/com._1c.v8.ibis.swp-1.1.1-SNAPSHOT.jar!/" />
+      <root url="jar://$USER_HOME$/Desktop/com._1c.v8.ibis.admin-1.6.7/lib/com._1c.v8.ibis-1.1.1-SNAPSHOT.jar!/" />
+      <root url="jar://$USER_HOME$/Desktop/com._1c.v8.ibis.admin-1.6.7/lib/com._1c.v8.swp.netty-1.0.3-SNAPSHOT.jar!/" />
+      <root url="jar://$USER_HOME$/Desktop/com._1c.v8.ibis.admin-1.6.7/lib/com._1c.v8.swp-1.0.3-SNAPSHOT.jar!/" />
+      <root url="jar://$USER_HOME$/Desktop/com._1c.v8.ibis.admin-1.6.7/lib/netty-3.2.6.Final.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
